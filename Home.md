@@ -2,7 +2,7 @@
 
 _Notes from first meeting, 29 August 2014, UAL Lab, room 401A._
 
-_Present: Paul, Aksel Olsen, Geoff Boeing, Pedro Peterson, Sam Maurer, Akshaj Vij, Tim Brathwaite, Sam Blanchard_ 
+_Present: Paul, Aksel Olsen, Geoff Boeing, Pedro Peterson, Sam Maurer, Akshaj Vij, Fletcher Foti, Tim Brathwaite, Sam Blanchard_ 
 
 ## Purpose and background
  
