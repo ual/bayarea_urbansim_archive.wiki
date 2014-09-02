@@ -31,28 +31,34 @@ loc choice model for households
 * Tim:Is there research on the effect on unit size in a building to overall building price?
 * Paul: More fancy hedonics could be imagined. Robust regressions, geographically weighted regressions
 * Michael Smith-Heimer said landlords are important players and in effect choose tenants. Interact logit probability of household choosing and landlord
+
 ### C: developer model
 * cleaner version than i PBA.
 * add aff hsg constraints in the hopper (??) 
 * density offsets for aff housing
 * Tim: what does the spot developer model do?
-* Paul: parcel is selected (??? tuned out)
+* Paul: parcel is selected (??? sorry didn't catch this; tuned out)
 
 ## Other business
 * Sam: Pulled together dataquick/corelogic. 10+yrs of data. Centroids, not geometries. Corelogic has parcel genealogy though.
+
 ## Tasks
-- [] get any aff hsg restrictions--data set from http://www.chpc.net/about/staffboard.html#JamesPappas
-- [] Sam Blanchard is doing data assembly
-- We have craigslist, nationally.
+
+- [ ] get any aff hsg restrictions--data set from http://www.chpc.net/about/staffboard.html#JamesPappas
+- [ ] Sam Blanchard is doing data assembly
+    - We have craigslist, nationally.
+
 Tim
-- imputation of unit size
-- [] tenure status (was this also Tim?)
+- [ ] imputation of unit size
+- [ ] imputation of tenure status (was this also Tim?)
+
 Sam M:
-- [] move-out model
+- [ ] move-out model
+
 Aksel:
-- [] move-in--main task: add budget constraints
-organization:
-- [] wiki or some such--get everyone on
-github.com/ual
+- [ ] move-in--main task: add budget constraints
+- organization:
+  - [ ] wiki or some such--get everyone on github.com/ual
+
 Pedro: 
-- [] aff hsg modeling
+- [ ] aff hsg modeling
