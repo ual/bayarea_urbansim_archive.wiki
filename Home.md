@@ -14,7 +14,8 @@ _Present: Paul, Aksel Olsen, Geoff Boeing, Pedro Peterson, Sam Maurer, Akshaj Vi
  
 Three main "branches" of this effort, one for each of three models--two sides of the household location dynamics (decision to leave, choice of housing) and the developer model.
 ## Models
-### A: move out income, age of householders determine rates of relocation model doesn't take into account rent burden/cost burden/tenure
+### A: move out income
+*age of householders determine rates of relocation model doesn't take into account rent burden/cost burden/tenure
 * paul: change from rate model to binary logit model, more RHS vars, conditioned on tenure.
 * Tim: how do we measure displacement?
 * --paul: folks that are priced out from their homes
