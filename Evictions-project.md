@@ -1,6 +1,3 @@
-# Evictions project
-
-
 ## Groups
 
 ### Developer model , proformas and affordable housing
