@@ -9,4 +9,4 @@
 
 # Meeting notes
 
-First meeting
+[First meeting](https://github.com/ual/bayarea_urbansim/wiki/Notes-from-first-meeting,-29-August-2014)
