@@ -1,0 +1,24 @@
+# Overview
+
+Make model represent affordable housing development with geographic specificity.
+
+# Issues
+
+##Affordable housing types
+Inclusionary
+
+100% Affordable
+
+##Financing
+Tax credits (LIHTC)
+Funding by parent project
+
+## Data needs
+*LIHTC distribution
+*Jurisdictional requirements for inclusionary housing
+*Zoning variation
+
+
+## Propososed conceptual algorithm
+
+## Work plan
