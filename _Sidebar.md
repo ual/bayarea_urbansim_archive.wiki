@@ -1,1 +1,0 @@
-This is a sidebar, which is totally cool.
