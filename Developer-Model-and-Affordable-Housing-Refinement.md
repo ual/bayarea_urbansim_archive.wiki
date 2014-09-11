@@ -7,8 +7,8 @@ Make model represent affordable housing development with geographic specificity.
 ##Affordable housing types
 * Inclusionary
 * 100% Affordable
-** Child projects
-** Aff hsg developers
+  * Child projects
+  * Aff hsg developers
 
 ###Financing
 * Tax credits (LIHTC)
