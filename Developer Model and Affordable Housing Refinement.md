@@ -15,11 +15,12 @@ Make model represent affordable housing development with geographic specificity.
 * Funding by parent project
 
 ### Data needs
-*LIHTC distribution
-*Jurisdictional requirements for inclusionary housing
-*Zoning variation
+* LIHTC distribution
+* Jurisdictional requirements for inclusionary housing
+* Zoning variation
 
 
 ### Propososed conceptual algorithm
+* Do we distinguish between different affordability levels? How can we not?
 
 ### Work plan
