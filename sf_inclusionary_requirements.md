@@ -14,13 +14,26 @@ Recognizing the difficulty of providing housing at affordable prices, the inclus
  * properties under SFRA jurisdiction 
  * State or Federal lands 
 
-### Rates
 
+### Options for compliance with the inclusionary requirement
+
+The general requirement is as follows: 
+* The _fee_ option: 20% Fee (§415.5)
+ * The fee is then levied based on the unit mix of the principal project, with 2013 rates as follows: Studio = $171,558; 1 bedroom = $236,545; 2 bedroom = $326,086 and 3 bedroom = $372,956.
+
+(Small site option in EN)
+* The _build_ option:
+ * Alternative #1 On-Site Units: 12% of unit count to be provided on-site, typically to be delivered as ownership housing (but could be delivered as rentals if sponsor can demonstrate that the units are not subject to rent control prohibitions in the Costa Hawkins Rental Housing Act )
+ * Alternative #2 Off-Site Units: 20% of unit count to be provided off-site within a one-mile radius of the main project
+ * Alternative #3 Combination: 20% of unit count to be provided off-site within a one-mile radius of the main project
+
+The Mayor's Office of Housing calculates the fee, payable BEFORE the issuance of the first construction document / site permit (§415.4).
 Affordable Housing Percentages:
-* 20% Fee
-* 12% of unit count to be provided on-site
-* 20% of unit count to be provided off-site within a one-mile radius
 
+The fee goes to a the Citywide Affordable Housing Fund. 
+
+### Timing
+* Project sponsor may elect compliance option prior to entitlement. If not, the fee option (§415.5) is the default option. 
 ## Resources
 
 ### Governing structure
