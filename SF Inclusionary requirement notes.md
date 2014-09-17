@@ -47,3 +47,13 @@ The San Francisco Mayor’s Office of Housing and Community Development periodic
 ### Useful summaries
 MOH has compiled this table
 http://sf-moh.org/modules/showdocument.aspx?documentid=7253
+
+
+###TODO###
+- [ ] can 100% projects get tax credits when standalone? WOuld be a big incentive to go off site. 
+- [ ] figure out affordability levels by district and distance requirements
+- [ ] how much do these funds add up to on a yearly basis?
+- [x] try to set up meeting w chandra on the aff housing dev process
+- [ ] how much can we use the existing feasibility model just with different cost inputs vs needing a new feasibility logic?
+- [ ] tenure of aff hsg
+  - [ ] what determines what it is? Do we need to model BMR? How big is the BMR market?
