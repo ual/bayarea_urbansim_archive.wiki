@@ -1,4 +1,7 @@
-# Semester Work plan. 
+# Semester Work Plan: Improving UrbanSim to Deal with Housing Affordability
+
+Faculty: Paul Waddell, Alexei Pozdnukov
+Grad Students: Danqing Zhang, Max Gardner, Nat Decker, Sam Blanchard, Sam Maurer (very limited time this semester)
 
 ## Background
 Transit-oriented development projects. Urban displacement project: low income households. Unexpected effect of affordable housing policies.  
@@ -37,18 +40,25 @@ We can not oversimplify - lots of HH have 100% or even higher cost burden in the
 
 ### Price - Demand Equilibration
 
-HH is a price taker - no market effect, but there is a price equalization in which we aggregate the location choice probabilities across households for each location (or submarket aggregation of locations) and change the price to reflect excess demand or excess supply at each location (submarket).  The current approach could be improved and made less ad-hoc. We have done prior work on an Availability constraints. No bidding on price now (first come first served), but there is another ad-hoc mechanism somehow included into the equalization. Research needed to account for rents and landlords adjusting prices.
+HH is a price taker individually, but should in the aggregate impact prices within submarkets in the short term. There is a price equilibration algorithm implemented in UrbanSim in which we aggregate the location choice probabilities across households for each location (or submarket aggregation of locations) and change the price to reflect excess demand or excess supply at each location (submarket).  The current approach could be improved and made less ad-hoc. We have done prior work on an Availability constraints that might also be relevant if we want to try improving the estimation of HLCM to account for these aggregate effects. There us no bidding process in the model now (households are either allocated on a first come first served approach, or are allocated only after the price equilibration process ensures that demand is less than or equal to supply in all submarkets. 
 
 
+## Developers. (Max)
 
-2. Developers. (Max) - we had less time to discuss this, so it's shorter.
+(we had less time to discuss this, so it's shorter)
 
-Developer model. ‘Messiest' of the models in UrbanSim.
+Developer model. ‘Messiest' of the models in UrbanSim.  Uses a pro forma to analyze the costs and expected revenues for alternative development projects, subject to the parcel geometry constraints and zoning constraints.  Goal this semester is to add two elements to it, and improve the code robustness in general.  
 
-Next Friday: Sam to schedule and give us a code walk through.
+### Affordable housing policy ID table. 
 
-Task 1. Affordable housing policy ID table. IDs of policies that apply to the parcel. Inclusionary zoning. RS means. Hedonic regression on rents.
+IDs of policies that apply to the parcel, such as Inclusionary Zoning. Nat is building this with some help on assigning it to parcels from Sam.  Nat will also provide overall guidance on how these models should work.
 
-Task 2. 100% subsidized units with a different model. Funds availability in each jurisdiction. Factor in building costs, etc.
+### Incorporate Inclusionary Housing policy in Pro Forma calculations
 
-Research task: better modeling framework of developers' behaviors needed, cause data are not available to formulate a DCM, etc.
+Max would use the policy lookup for each parcel to determine whether there are any inclusionary housing policies that apply to a parcel, and if so, make changes in the revenue calculation to account for the reduced revenue caused by a specific percentage of units in the project being reserved for a certain rent level.
+
+
+### 100% subsidized units 
+
+Max would implement a different model for development of 100% affordable units. There is some code in UrbanSim now to track Funds availability in each jurisdiction, to be used for construction of affordable housing. Factor in building costs, etc.  Nat will provide more specification detail here, drawing on earlier drafts developed by Pedro Peterson (now at SF Planning but also DCRP PhD) and Aksel Olsen (now at ABAG but also in DCRP PhD).
+
