@@ -10,6 +10,7 @@ This is the wiki for UAL work on bayarea_urbansim.
 #### Spring 2016 notes
 
 * [Spring 2016 Research Plan](https://github.com/ual/bayarea_urbansim/wiki/Spring-2016-Research-Plan)
+* [General to do and loose ends](https://github.com/ual/bayarea_urbansim/wiki/General-to-do-and-loose-ends)
 
 #### Older notes
 
