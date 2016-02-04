@@ -1,6 +1,6 @@
 This is the wiki for UAL work on bayarea_urbansim. 
 
-When you add a page, please edit this index to include it in the appropriate section (there's doesn't seem to be a way to do this automatically). If you change the title of a page, you'll probably need to change the link here too. Page titles cannot include special characters.
+When you add a page, please edit this index to include it in the appropriate section (there doesn't seem to be a way to do this automatically). If you change the title of a page, you'll probably need to change the link here too. Page titles cannot include special characters.
 
 #### Reference pages
 
