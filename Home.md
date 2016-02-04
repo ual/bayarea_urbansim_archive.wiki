@@ -2,12 +2,14 @@ This is the wiki for UAL work on bayarea_urbansim.
 
 #### Reference pages
 
-* [Spring 2016 Research Plan](https://github.com/ual/bayarea_urbansim/wiki/Spring-2016-Research-Plan)
 * [Keeping the GitHub repo organized](https://github.com/ual/bayarea_urbansim/wiki/Keeping-the-GitHub-repo-organized)
+* [Intro to UrbanSim](https://github.com/ual/bayarea_urbansim/blob/arb/arb_notebooks/_urbansim_intro.md)
+* [How to install bayarea_urbansim](https://github.com/ual/bayarea_urbansim/wiki/How-to-install-bayarea_urbansim)
+* [How to get familiar with the code](https://github.com/ual/bayarea_urbansim/wiki/How-to-get-familiar-with-the-code)
 
 #### Spring 2016 notes
 
-* 
+* [Spring 2016 Research Plan](https://github.com/ual/bayarea_urbansim/wiki/Spring-2016-Research-Plan)
 
 #### Older notes
 
