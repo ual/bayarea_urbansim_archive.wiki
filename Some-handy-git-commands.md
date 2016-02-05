@@ -68,4 +68,37 @@ git commit -m "Commit message"
 
 # Send local changes to Github (after they've been committed):
 git push
+
+# If not keeping any local changes, and just want to update from Github:
+git fetch origin
+git reset --hard origin/master
+
+# See local branches and remote branches
+git branch
+git branch -a
+
+# Merge changes from another branch into the checked out branch:
+git merge <branch>
+
+# Edit last commit message (ideally before pushing any changes to Github):
+git commit --amend -m "new message"
+
+# View activity log of commits, pulls, resets, etc:
+git reflog
+git log  # for more details
+
+# Roll back commits:
+git reset --hard <commit_hash>  # get the hash from reflog
+git reset --hard HEAD~10  # 10 commits
+
+# Remove a commit from history, for example if you've accidentally uploaded a password:
+git revert <commit_hash>  # where this is the one you want to get rid of
+
+# Unstage files from pending commit, without losing changes:
+git reset --soft HEAD
+
+# When you're in conflict resolution state, can check out individual files:
+git checkout --theirs path/of/file  # or --ours
+git add path/of/file
+git commit -m "Resolves merge conflicts"
 ```
