@@ -5,6 +5,7 @@ When you add a page, please edit this index to include it in the appropriate sec
 #### Reference pages
 
 * [Keeping the GitHub repo organized](https://github.com/ual/bayarea_urbansim/wiki/Keeping-the-GitHub-repo-organized)
+* [Some handy git commands](https://github.com/ual/bayarea_urbansim/wiki/Some-handy-git-commands)
 * [Intro to UrbanSim](https://github.com/ual/bayarea_urbansim/blob/arb/arb_notebooks/_urbansim_intro.md)
 * [How to install bayarea_urbansim](https://github.com/ual/bayarea_urbansim/wiki/How-to-install-bayarea_urbansim)
 * [How to get familiar with the code](https://github.com/ual/bayarea_urbansim/wiki/How-to-get-familiar-with-the-code)
