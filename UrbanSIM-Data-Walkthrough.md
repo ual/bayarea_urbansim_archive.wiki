@@ -139,13 +139,14 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 
 ###2.2 Other settings
 #### 2.2.1 definition
+* [defined in bayearea_urbansim configs folder settings.yaml file](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L12-L331)
 
 #### 2.2.2 initiation for urbansim project
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
 *[other settings loaded from settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L54-L66)
 
 #### 2.2.3 usage
-
+???
 ## 3 orca.table Descriptions
 * [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
 
