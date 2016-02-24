@@ -106,6 +106,7 @@ Below is a compilation of all the tables used in the parcel version of UrbanSim.
 
 
 | **Table Name** | **Required** | **Brief Description** |
+| ------------- |:-------------:| -----:|
 | annual_employment_control_totals |  Y  | Control totals containing the aggregate targets for employment by sector |
 | annual_household_control_totals |  Y  | Control totals containing the aggregate targets for households by type |
 | annual_household_relocation_rates |  Y  | Annual relocation rates for households by category |
