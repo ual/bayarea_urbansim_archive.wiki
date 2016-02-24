@@ -104,7 +104,7 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
 ```
 ## 2 Aggregations
 ### 2.1 Definition
-Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
+*[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
 
 ```python
 aggregation_tables:
@@ -117,8 +117,11 @@ unit_aggregation_tables:
   - nodes
   - logsums
 ```
-
-### 2.2 Usage
+### 2.2 Initiation
+* [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
+* [aggregation_table is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
+* Here we do not need population ,since aggregation is in essence join_tbls : list of strings, a.k.a a list of populated dataframes to give neighborhood info
+### 2.3 Usage
 ```python
 # creating a residential rental hedonic
 @orca.step('rrh_estimate')
@@ -130,7 +133,7 @@ def rh_cl_estimate(craigslist, aggregations):
 utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
 ```
 
-## Other settings
+## 3 Other settings
 
 ## 4 Table Descriptions
 * [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
