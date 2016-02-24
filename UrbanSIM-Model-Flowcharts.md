@@ -46,7 +46,7 @@ def zoning_np(parcels_geography):
  'zoning_baseline',]
 
 ### 1.1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
-** Adding columns to "nodes" orca table **
+**Adding columns to "nodes" orca table**
 columns added by neighborhood_vars.yaml:
 ```python
 Index([u'sum_residential_units', u'sum_nonresidential_units',
