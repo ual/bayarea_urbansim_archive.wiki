@@ -2,6 +2,21 @@ URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
 
 ## Data
+### from "2015_06_01_bayarea_v3.h5" file
+parcels, buildings,households,jobs,zones
+
+
+```python
+#Putting tables in the HDF5 file
+store = pd.HDFStore(h5_path)
+store['parcels'] = parcels # http://urbansim.org/Documentation/Parcel/ParcelTable
+store['buildings'] = buildings # http://urbansim.org/Documentation/Parcel/BuildingsTable
+store['households'] = hh # http://urbansim.org/Documentation/Parcel/HouseholdsTable
+store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
+store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
+store.close()
+```
+
 
 ## Models
 
