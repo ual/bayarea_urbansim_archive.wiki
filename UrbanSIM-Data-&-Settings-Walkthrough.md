@@ -9,6 +9,9 @@ URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 * [initialize and populate orca.tables(parcels, buildings,households,jobs,zones) from orca.injectable "store" in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L82-L182)
 * [Here is a script to export data to h5 file](https://github.com/ual/bayarea_urbansim/blob/master/data_regeneration/export_to_h5.py#L60-L67)
 
+#### 1.1.2 Usage
+
+
 ### 1.2 from datasources and variables
 datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
 of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
