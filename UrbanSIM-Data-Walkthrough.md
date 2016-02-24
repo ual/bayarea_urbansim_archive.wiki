@@ -11,7 +11,7 @@ def hdfstore(settings):
     return pd.HDFStore(
         os.path.join(misc.data_dir(), settings["store"]),
         mode='r')
-```python
+```
 * Here is a script to export data to h5 file
 ```python
 #Putting tables in the HDF5 file
