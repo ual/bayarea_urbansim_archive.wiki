@@ -16,9 +16,48 @@ store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
 store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
 store.close()
 ```
-### [2]
+### [2] from datasources and variables
+datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
+of existent orca tables.Below orca tables are either created from above 5 tables or created by reading a outside csv file located in data folder.
 
-### [3]
+```python
+@orca.table('zoning_np', cache=True)
+def zoning_np(parcels_geography):
+    scenario_zoning = pd.read_csv(os.path.join(misc.data_dir(),
+                                                 'zoning_mods_np.csv'))
+    return pd.merge(parcels_geography.to_frame(),
+                    scenario_zoning,
+                    on=['jurisdiction', 'pda_id', 'tpp_id', 'exp_id'],
+                    how='left')
+```
+
+['residential_units',
+ 'zoning_np',
+ 'household_controls',
+ 'craigslist',
+ 'parcels_geography',
+ 'development_projects',
+ 'costar',
+ 'household_extras',
+ 'homesales',
+ 'zoning_lookup',
+ 'employment_controls',
+ 'logsums',
+ 'zoning_baseline',]
+
+### [3] from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
+Adding columns to "nodes" orca table
+columns added by neighborhood_vars.yaml:
+Index([u'sum_residential_units', u'sum_nonresidential_units',
+       u'ave_sqft_per_unit', u'ave_lot_size_per_unit', u'population', u'poor',
+       u'blacks', u'whites', u'nonwhites', u'hispanics', u'asians', u'renters',
+       u'singles', u'two_persons', u'three_plus', u'sfdu', u'ave_hhsize',
+       u'jobs', u'jobs3k', u'ave_income', u'pct_nonwhite', u'pct_renters',
+       u'pct_hisp', u'pct_three_plus', u'poverty_rate', u'pct_singles',
+       u'pct_white', u'pct_black', u'pct_asian', u'pct_two_persons'],
+      dtype='object')
+
+columns added by prices_vars.yaml:
 
 ##Aggregations
 ### [1] Definition
@@ -44,6 +83,9 @@ def rh_cl_estimate(craigslist, aggregations):
     return utils.hedonic_estimate("rrh.yaml", craigslist, aggregations)
 ```
 
+```python
+utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
+```
 
 # Models
 
