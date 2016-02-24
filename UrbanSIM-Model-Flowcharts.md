@@ -1,7 +1,7 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
-# Data Structure
-## Data
+# 1 Data Structure
+## 1.1 Data
 ### [1] from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
@@ -64,7 +64,7 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
        u'industrial'],
       dtype='object')
 ```
-##Aggregations
+## 1.2 Aggregations
 ### [1] Definition
 Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
 
