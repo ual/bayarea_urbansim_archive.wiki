@@ -94,9 +94,7 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 
 
 ## 3 Table Descriptions
-Below is a compilation of all the tables used in the parcel version of UrbanSim. Each table name links to a description of the columns within the table. The tables are listed alphabetically.
-
-
+* [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
 
 | **Table Name** | **Required** | **Brief Description** |
 | ------------- |:-------------:| -----:|
