@@ -18,7 +18,7 @@ store.close()
 ```
 ### [2] from datasources and variables
 datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
-of existent orca tables.Below orca tables are either created from above 5 tables or created by reading a outside csv file located in data folder.
+of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
 
 ```python
 @orca.table('zoning_np', cache=True)
