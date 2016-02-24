@@ -11,6 +11,7 @@ When you add a page, please edit this index to include it in the appropriate sec
 * [How to get familiar with the code](https://github.com/ual/bayarea_urbansim/wiki/How-to-get-familiar-with-the-code)
 * [Extra notes for going through urbansim code](https://github.com/ual/bayarea_urbansim/wiki/Extra-notes-for-going-through-urbansim-code)
 * [UrbanSIM Model Flowcharts](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Model-Flowcharts)
+* [UrbanSIM Data Walkthrough](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Data-Walkthrough)
 
 #### Spring 2016 notes
 
