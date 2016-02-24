@@ -4,7 +4,15 @@ URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 ### 1.1 from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
-
+* [called in urbansim_defaults datasources.py file]
+```python
+@orca.injectable('store', cache=True)
+def hdfstore(settings):
+    return pd.HDFStore(
+        os.path.join(misc.data_dir(), settings["store"]),
+        mode='r')
+```python
+* Here is a script to export data to h5 file
 ```python
 #Putting tables in the HDF5 file
 store = pd.HDFStore(h5_path)
