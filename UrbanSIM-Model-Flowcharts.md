@@ -1,7 +1,9 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
 
-### synthicity/bayarea_urbansim master branch (as of July, 2015)
+## Data
+
+## Models
 
 Where do households come from?
 - MTC population synthesizer
