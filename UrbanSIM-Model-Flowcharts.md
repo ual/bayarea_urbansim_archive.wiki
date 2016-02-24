@@ -1,8 +1,8 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
-# 1 Data Structure
+# [1] Data Structure
 ## 1.1 Data
-### [1] from "2015_06_01_bayarea_v3.h5" file
+### 1.1.1 from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
 
@@ -16,7 +16,7 @@ store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
 store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
 store.close()
 ```
-### [2] from datasources and variables
+### 1.1.2 from datasources and variables
 datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
 of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
 
@@ -45,7 +45,7 @@ def zoning_np(parcels_geography):
  'logsums',
  'zoning_baseline',]
 
-### [3] "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
+### 1.1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
 ** Adding columns to "nodes" orca table **
 columns added by neighborhood_vars.yaml:
 ```python
@@ -65,7 +65,7 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
       dtype='object')
 ```
 ## 1.2 Aggregations
-### [1] Definition
+### 1.2.1 Definition
 Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
 
 ```python
@@ -80,7 +80,7 @@ unit_aggregation_tables:
   - logsums
 ```
 
-### [2] Usage
+### 1.2.2 Usage
 ```python
 # creating a residential rental hedonic
 @orca.step('rrh_estimate')
@@ -92,7 +92,7 @@ def rh_cl_estimate(craigslist, aggregations):
 utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
 ```
 
-# 2 Models
+# [2] Models
 
 Where do households come from?
 - MTC population synthesizer
