@@ -106,8 +106,23 @@ Below is a compilation of all the tables used in the parcel version of UrbanSim.
 | jobs |  Y  | Employment data, for accessibility and density variables |
 | parcels |  Y  | Parcels, usually based on property ownership, which may contain 0, 1 or more buildings |
 | zones |  Y  | Zones used in the travel model, for accessibility and density variables |
+| residential_units |  |  |
+| zoning_np |  |  |
+| household_controls |  |  |
+| craigslist |  |  |
+| parcels_geography |  |  |
+| development_projects |  |  |
+| costar |  |  |
+| household_extras |  |  |
+| homesales |  |  |
+| zoning_lookup |  |  |
+| employment_controls |  |  |
+| logsums |  |  |
+| zoning_baseline |  |  |
+| nodes |  |  |
 
-# [2] Models
+
+
 
 Where do households come from?
 - MTC population synthesizer
