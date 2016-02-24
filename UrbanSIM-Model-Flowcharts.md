@@ -92,7 +92,7 @@ def rh_cl_estimate(craigslist, aggregations):
 utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
 ```
 
-# Models
+# 2 Models
 
 Where do households come from?
 - MTC population synthesizer
