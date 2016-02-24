@@ -102,8 +102,9 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
        u'industrial'],
       dtype='object')
 ```
-## 2 Aggregations(orca.injectable)
-### 2.1 Definition
+## 2 settings:orca.injectable
+###2.1 Aggregations
+#### 2.1.1 Definition
 *[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
 
 ```python
@@ -117,13 +118,13 @@ unit_aggregation_tables:
   - nodes
   - logsums
 ```
-### 2.2 Initiation
+### 2.1.2 Initiation
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
 * [aggregation_table is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
 * [where is unit_aggregation table initiated???]
 * Here we do not need population ,since aggregation is in essence join_tbls : list of strings, a.k.a a list of populated dataframes to give neighborhood info
 
-### 2.3 Usage
+### 2.1.3 Usage
 * [called in bayarea_urbansim models.py](https://github.com/ual/bayarea_urbansim/blob/arb/models.py#L16-L24)
 ```python
 # creating a residential rental hedonic
@@ -135,6 +136,9 @@ def rh_cl_estimate(craigslist, aggregations):
 ```python
 utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
 ```
+
+###2.1 Other settings
+
 
 ## 3 Other settings
 
