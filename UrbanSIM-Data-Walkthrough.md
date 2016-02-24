@@ -130,9 +130,9 @@ def rh_cl_estimate(craigslist, aggregations):
 utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
 ```
 
+## Other settings
 
-
-## 3 Table Descriptions
+## 4 Table Descriptions
 * [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
 
 | **Table Name** | **Required** | **Brief Description** | **Columns**|
@@ -159,7 +159,7 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 
 
 
-## 4 orca table relationships diagram
+## 5 orca table relationships diagram
 How are the tables linked: by defining a "broadcast". See the bottom of datasources.py for some examples.
 ```python
 # this specifies the relationships between tables
