@@ -96,27 +96,27 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 ## 3 Table Descriptions
 * [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
 
-| **Table Name** | **Required** | **Brief Description** |
-| ------------- |:-------------:| -----:|
-| buildings |  Y  | Individual buildings on a parcel |
-| households |  Y  | Household data, for socioeconomic and density variables |
-| jobs |  Y  | Employment data, for accessibility and density variables |
-| parcels |  Y  | Parcels, usually based on property ownership, which may contain 0, 1 or more buildings |
-| zones |  Y  | Zones used in the travel model, for accessibility and density variables |
-| residential_units |  |  |
-| zoning_np |  |  |
-| household_controls |  |  |
-| craigslist |  |  |
-| parcels_geography |  |  |
-| development_projects |  |  |
-| costar |  |  |
-| household_extras |  |  |
-| homesales |  |  |
-| zoning_lookup |  |  |
-| employment_controls |  |  |
-| logsums |  |  |
-| zoning_baseline |  |  |
-| nodes |  |  |
+| **Table Name** | **Required** | **Brief Description** | **Columns**|
+| ------------- |:-------------:| -----:||
+| buildings |  Y  | Individual buildings on a parcel ||
+| households |  Y  | Household data, for socioeconomic and density variables ||
+| jobs |  Y  | Employment data, for accessibility and density variables ||
+| parcels |  Y  | Parcels, usually based on property ownership, which may contain 0, 1 or more buildings ||
+| zones |  Y  | Zones used in the travel model, for accessibility and density variables ||
+| residential_units |  |  ||
+| zoning_np |  |  ||
+| household_controls |  |  ||
+| craigslist |  |  ||
+| parcels_geography |  |  ||
+| development_projects |  |  ||
+| costar |  |  ||
+| household_extras |  |  ||
+| homesales |  |  ||
+| zoning_lookup |  |  ||
+| employment_controls |  |  ||
+| logsums |  |  ||
+| zoning_baseline |  |  ||
+| nodes |  |  ||
 
 
 
