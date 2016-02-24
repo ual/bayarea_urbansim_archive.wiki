@@ -123,13 +123,18 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 ## 4 orca table relationships diagram
 How are the tables linked: by defining a "broadcast". See the bottom of datasources.py for some examples.
 ```python
+# this specifies the relationships between tables
+orca.broadcast('parcels_geography', 'buildings', cast_index=True, onto_on='parcel_id')
+
+orca.broadcast('nodes', 'homesales', cast_index=True, onto_on='node_id')
+orca.broadcast('nodes', 'costar', cast_index=True, onto_on='node_id')
 orca.broadcast('nodes', 'craigslist', cast_index=True, onto_on='node_id')
-```
-That tells orca that the node_id column of the craigslist table matches the primary index of the nodes table, which lets you automatically do database-style operations to merge data from two two tables. 
 
-There's some code right above showing how the broadcast can be used:
-```python
-misc.reindex(household_extras.hisp, households.serialno).fillna(0)
-```
+orca.broadcast('logsums', 'homesales', cast_index=True, onto_on='zone_id')
+orca.broadcast('logsums', 'costar', cast_index=True, onto_on='zone_id')
+orca.broadcast('logsums', 'craigslist', cast_index=True, onto_on='zone_id')
 
-What that does (i think) is take a column from the household_extras table and merge it onto the households table using a broadcast relationship. 
+orca.broadcast('buildings', 'residential_units', cast_index=True, onto_on='building_id')
+
+orca.broadcast('households', 'household_extras', cast_index=True, onto_on='serialno')
+```
