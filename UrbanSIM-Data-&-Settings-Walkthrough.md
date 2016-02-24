@@ -99,17 +99,7 @@ list of strings, a.k.a a list of populated dataframes
 #### 2.1.1 Definition
 *[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
 
-```python
-aggregation_tables:
-  - nodes
-  - logsums
 
-
-unit_aggregation_tables:
-  - buildings
-  - nodes
-  - logsums
-```
 ### 2.1.2 Initiation
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
 * [aggregation orca.injectable is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
@@ -118,16 +108,6 @@ unit_aggregation_tables:
 
 ### 2.1.3 Usage
 * [called in bayarea_urbansim models.py](https://github.com/ual/bayarea_urbansim/blob/arb/models.py#L16-L24)
-```python
-# creating a residential rental hedonic
-@orca.step('rrh_estimate')
-def rh_cl_estimate(craigslist, aggregations):
-    return utils.hedonic_estimate("rrh.yaml", craigslist, aggregations)
-```
-
-```python
-utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
-```
 
 ###2.2 Other settings
 #### 2.2.1 definition
