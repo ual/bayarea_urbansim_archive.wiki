@@ -97,7 +97,7 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 * [Note created by Paul from UrbanSIM website](https://github.com/UDST/urbansim/wiki/UrbanSim-Parcel-Version)
 
 | **Table Name** | **Required** | **Brief Description** | **Columns**|
-| ------------- |:-------------:| -----:|-----:|
+| ------------- |:-------------:| -----:|------------:|
 | buildings |  Y  | Individual buildings on a parcel ||
 | households |  Y  | Household data, for socioeconomic and density variables ||
 | jobs |  Y  | Employment data, for accessibility and density variables ||
