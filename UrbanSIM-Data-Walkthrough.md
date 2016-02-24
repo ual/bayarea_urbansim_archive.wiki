@@ -1,8 +1,7 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
-# [1] Data Structure
-## 1.1 Data
-### 1.1.1 from "2015_06_01_bayarea_v3.h5" file
+## 1 Data
+### 1.1 from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
 
@@ -16,7 +15,7 @@ store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
 store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
 store.close()
 ```
-### 1.1.2 from datasources and variables
+### 1.2 from datasources and variables
 datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
 of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
 
@@ -45,7 +44,7 @@ def zoning_np(parcels_geography):
  'logsums',
  'zoning_baseline',]
 
-### 1.1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
+### 1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
 **Adding columns to "nodes" orca table**
 columns added by neighborhood_vars.yaml:
 ```python
@@ -64,8 +63,8 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
        u'industrial'],
       dtype='object')
 ```
-## 1.2 Aggregations
-### 1.2.1 Definition
+## 2 Aggregations
+### 2.1 Definition
 Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
 
 ```python
@@ -80,7 +79,7 @@ unit_aggregation_tables:
   - logsums
 ```
 
-### 1.2.2 Usage
+### 2.2 Usage
 ```python
 # creating a residential rental hedonic
 @orca.step('rrh_estimate')
@@ -94,7 +93,7 @@ utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_in
 
 
 
-## 1.3 Table Descriptions
+## 3 Table Descriptions
 Below is a compilation of all the tables used in the parcel version of UrbanSim. Each table name links to a description of the columns within the table. The tables are listed alphabetically.
 
 
@@ -123,7 +122,7 @@ Below is a compilation of all the tables used in the parcel version of UrbanSim.
 
 
 
-## 1.4 orca table relationships diagram
+## 4 orca table relationships diagram
 How are the tables linked: by defining a "broadcast". See the bottom of datasources.py for some examples.
 ```python
 orca.broadcast('nodes', 'craigslist', cast_index=True, onto_on='node_id')
