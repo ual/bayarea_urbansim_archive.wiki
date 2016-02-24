@@ -112,8 +112,8 @@ unit_aggregation_tables:
 ```
 ### 2.1.2 Initiation
 * [load settings.yaml in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L22-L29)
-* [aggregation_table is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
-* [where is unit_aggregation table initiated???]
+* [aggregation orca.injectable is initiated in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L69-L74)
+* [unit_aggregation orca.injectable is initiated in bayarea_urbansim arb version datasources.py file](https://github.com/ual/bayarea_urbansim/blob/arb/datasources.py#L331-L336)
 * Here we do not need population ,since aggregation is in essence join_tbls : list of strings, a.k.a a list of populated dataframes to give neighborhood info
 
 ### 2.1.3 Usage
