@@ -48,6 +48,7 @@ def zoning_np(parcels_geography):
 ### [3] from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
 Adding columns to "nodes" orca table
 columns added by neighborhood_vars.yaml:
+```python
 Index([u'sum_residential_units', u'sum_nonresidential_units',
        u'ave_sqft_per_unit', u'ave_lot_size_per_unit', u'population', u'poor',
        u'blacks', u'whites', u'nonwhites', u'hispanics', u'asians', u'renters',
@@ -56,9 +57,13 @@ Index([u'sum_residential_units', u'sum_nonresidential_units',
        u'pct_hisp', u'pct_three_plus', u'poverty_rate', u'pct_singles',
        u'pct_white', u'pct_black', u'pct_asian', u'pct_two_persons'],
       dtype='object')
-
+```
 columns added by prices_vars.yaml:
-
+```python
+Index([u'residential_price', u'residential_rent', u'retail', u'office',
+       u'industrial'],
+      dtype='object')
+```
 ##Aggregations
 ### [1] Definition
 Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
