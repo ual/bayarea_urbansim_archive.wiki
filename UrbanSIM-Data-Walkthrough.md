@@ -104,6 +104,7 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
 ```
 ## 2 settings:orca.injectable
 ###2.1 Aggregations
+list of strings, a.k.a a list of populated dataframes
 #### 2.1.1 Definition
 *[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
 
