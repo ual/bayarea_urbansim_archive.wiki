@@ -2,31 +2,20 @@ URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
 ## 1 Data(orca.table)
 ### 1.1 from "2015_06_01_bayarea_v3.h5" file
-
-#### 1.1.1 Initiation & Population
+#### 1.1.1 Definition
+parcels, buildings,households,jobs,zones
+#### 1.1.2 Initiation & Population
 
 * [load hd5 file as orca.injectable "store" in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L42-L46)
 * [initialize and populate orca.tables(parcels, buildings,households,jobs,zones) from orca.injectable "store" in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L82-L182)
 * [Here is a script to export data to h5 file](https://github.com/ual/bayarea_urbansim/blob/master/data_regeneration/export_to_h5.py#L60-L67)
 
 #### 1.1.2 Usage
-
+To be complete
 
 ### 1.2 from datasources and variables
-datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
-of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
 
-```python
-@orca.table('zoning_np', cache=True)
-def zoning_np(parcels_geography):
-    scenario_zoning = pd.read_csv(os.path.join(misc.data_dir(),
-                                                 'zoning_mods_np.csv'))
-    return pd.merge(parcels_geography.to_frame(),
-                    scenario_zoning,
-                    on=['jurisdiction', 'pda_id', 'tpp_id', 'exp_id'],
-                    how='left')
-```
-
+#### 1.2.1 Definition
 ['residential_units',
  'zoning_np',
  'household_controls',
@@ -40,6 +29,14 @@ def zoning_np(parcels_geography):
  'employment_controls',
  'logsums',
  'zoning_baseline',]
+
+#### 1.2.2 Initiation & Population
+* [Some orca.tables are initialized in urbansim_defaults datasources.py file from local csv file from bayarea_urbansim data folder](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L114-L123)
+* [Some orca.tables are initialized in bayarea_urbansim- datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
+of existent orca tables.](https://github.com/ual/bayarea_urbansim/blob/master/datasources.py#L173-L201)
+
+#### 1.2.3 Usage
+To be complete
 
 ### 1.3 "Nodes":
 nodes is set up as an empty table in urbansim_defaults, and then populated with calculated values when the model steps run.
