@@ -1,6 +1,6 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
-## 1 Data
+## 1 Data(orca.table)
 ### 1.1 from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
@@ -102,7 +102,7 @@ Index([u'residential_price', u'residential_rent', u'retail', u'office',
        u'industrial'],
       dtype='object')
 ```
-## 2 Aggregations
+## 2 Aggregations(orca.injectable)
 ### 2.1 Definition
 *[Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults](https://github.com/ual/bayarea_urbansim/blob/arb/configs/settings.yaml#L1-L9)
 
