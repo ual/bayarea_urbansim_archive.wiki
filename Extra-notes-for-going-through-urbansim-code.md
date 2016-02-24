@@ -1,4 +1,4 @@
-###  [1] How table are linked
+###  [1] How table are linked(by Samuel)
 How are the tables linked: by defining a "broadcast". See the bottom of datasources.py for some examples.
 ```python
 orca.broadcast('nodes', 'craigslist', cast_index=True, onto_on='node_id')
