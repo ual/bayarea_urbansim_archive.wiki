@@ -44,7 +44,16 @@ def zoning_np(parcels_geography):
  'logsums',
  'zoning_baseline',]
 
-### 1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
+### 1.3 "Nodes":
+nodes is set up as an empty table in urbansim_defaults, and then populated with calculated values when the model steps run.
+
+####1.3.1 Initiation
+
+* [set up as an empty table in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L172-L174)
+
+
+####1.3.2 Population
+* [ populated with calculated values when the model steps run in urbansim_defaults models.py file, here networks.from_yaml(net, "neighborhood_vars.yaml") and networks.from_yaml(net, "price_vars.yaml") are called](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/models.py#L119-L134)
 **Adding columns to "nodes" orca table**
 columns added by neighborhood_vars.yaml:
 ```python
