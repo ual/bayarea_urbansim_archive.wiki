@@ -1,0 +1,138 @@
+URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
+
+# [1] Data Structure
+## 1.1 Data
+### 1.1.1 from "2015_06_01_bayarea_v3.h5" file
+parcels, buildings,households,jobs,zones
+
+
+```python
+#Putting tables in the HDF5 file
+store = pd.HDFStore(h5_path)
+store['parcels'] = parcels # http://urbansim.org/Documentation/Parcel/ParcelTable
+store['buildings'] = buildings # http://urbansim.org/Documentation/Parcel/BuildingsTable
+store['households'] = hh # http://urbansim.org/Documentation/Parcel/HouseholdsTable
+store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
+store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
+store.close()
+```
+### 1.1.2 from datasources and variables
+datasources.py is used to load local data into orca table.Then variables.py is used to generate new columns
+of existent orca tables.Below orca tables are **either created from above 5 tables or created by reading a outside csv file** located in data folder.
+
+```python
+@orca.table('zoning_np', cache=True)
+def zoning_np(parcels_geography):
+    scenario_zoning = pd.read_csv(os.path.join(misc.data_dir(),
+                                                 'zoning_mods_np.csv'))
+    return pd.merge(parcels_geography.to_frame(),
+                    scenario_zoning,
+                    on=['jurisdiction', 'pda_id', 'tpp_id', 'exp_id'],
+                    how='left')
+```
+
+['residential_units',
+ 'zoning_np',
+ 'household_controls',
+ 'craigslist',
+ 'parcels_geography',
+ 'development_projects',
+ 'costar',
+ 'household_extras',
+ 'homesales',
+ 'zoning_lookup',
+ 'employment_controls',
+ 'logsums',
+ 'zoning_baseline',]
+
+### 1.1.3 "Nodes":from orca steps defined by neighborhood_vars.yaml and price_vars.yaml
+**Adding columns to "nodes" orca table**
+columns added by neighborhood_vars.yaml:
+```python
+Index([u'sum_residential_units', u'sum_nonresidential_units',
+       u'ave_sqft_per_unit', u'ave_lot_size_per_unit', u'population', u'poor',
+       u'blacks', u'whites', u'nonwhites', u'hispanics', u'asians', u'renters',
+       u'singles', u'two_persons', u'three_plus', u'sfdu', u'ave_hhsize',
+       u'jobs', u'jobs3k', u'ave_income', u'pct_nonwhite', u'pct_renters',
+       u'pct_hisp', u'pct_three_plus', u'poverty_rate', u'pct_singles',
+       u'pct_white', u'pct_black', u'pct_asian', u'pct_two_persons'],
+      dtype='object')
+```
+columns added by prices_vars.yaml:
+```python
+Index([u'residential_price', u'residential_rent', u'retail', u'office',
+       u'industrial'],
+      dtype='object')
+```
+## 1.2 Aggregations
+### 1.2.1 Definition
+Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
+
+```python
+aggregation_tables:
+  - nodes
+  - logsums
+
+
+unit_aggregation_tables:
+  - buildings
+  - nodes
+  - logsums
+```
+
+### 1.2.2 Usage
+```python
+# creating a residential rental hedonic
+@orca.step('rrh_estimate')
+def rh_cl_estimate(craigslist, aggregations):
+    return utils.hedonic_estimate("rrh.yaml", craigslist, aggregations)
+```
+
+```python
+utils.hedonic_estimate("rrh_new.yaml", orca.get_table('craigslist'), orca.get_injectable('aggregations'))
+```
+
+
+
+## 1.3 Table Descriptions
+Below is a compilation of all the tables used in the parcel version of UrbanSim. Each table name links to a description of the columns within the table. The tables are listed alphabetically.
+
+
+
+| **Table Name** | **Required** | **Brief Description** |
+| ------------- |:-------------:| -----:|
+| buildings |  Y  | Individual buildings on a parcel |
+| households |  Y  | Household data, for socioeconomic and density variables |
+| jobs |  Y  | Employment data, for accessibility and density variables |
+| parcels |  Y  | Parcels, usually based on property ownership, which may contain 0, 1 or more buildings |
+| zones |  Y  | Zones used in the travel model, for accessibility and density variables |
+| residential_units |  |  |
+| zoning_np |  |  |
+| household_controls |  |  |
+| craigslist |  |  |
+| parcels_geography |  |  |
+| development_projects |  |  |
+| costar |  |  |
+| household_extras |  |  |
+| homesales |  |  |
+| zoning_lookup |  |  |
+| employment_controls |  |  |
+| logsums |  |  |
+| zoning_baseline |  |  |
+| nodes |  |  |
+
+
+
+## 1.4 orca table relationships diagram
+How are the tables linked: by defining a "broadcast". See the bottom of datasources.py for some examples.
+```python
+orca.broadcast('nodes', 'craigslist', cast_index=True, onto_on='node_id')
+```
+That tells orca that the node_id column of the craigslist table matches the primary index of the nodes table, which lets you automatically do database-style operations to merge data from two two tables. 
+
+There's some code right above showing how the broadcast can be used:
+```python
+misc.reindex(household_extras.hisp, households.serialno).fillna(0)
+```
+
+What that does (i think) is take a column from the household_extras table and merge it onto the households table using a broadcast relationship. 
