@@ -50,11 +50,33 @@ nodes is set up as an empty table in urbansim_defaults, and then populated with 
 ####1.3.1 Initiation
 
 * [set up as an empty table in urbansim_defaults datasources.py file](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/datasources.py#L172-L174)
-
+```python
+@orca.table("nodes", cache=True)
+def nodes():
+    return pd.DataFrame()
+```
 
 ####1.3.2 Population
 * [ populated with calculated values when the model steps run in urbansim_defaults models.py file, here networks.from_yaml(net, "neighborhood_vars.yaml") and networks.from_yaml(net, "price_vars.yaml") are called](https://github.com/ual/urbansim_defaults/blob/master/urbansim_defaults/models.py#L119-L134)
-**Adding columns to "nodes" orca table**
+* Adding columns to "nodes" orca table
+```python
+@orca.step('neighborhood_vars')
+def neighborhood_vars(net):
+    nodes = networks.from_yaml(net, "neighborhood_vars.yaml")
+    nodes = nodes.fillna(0)
+    print nodes.describe()
+    orca.add_table("nodes", nodes)
+
+
+@orca.step('price_vars')
+def price_vars(net):
+    nodes2 = networks.from_yaml(net, "price_vars.yaml")
+    nodes2 = nodes2.fillna(0)
+    print nodes2.describe()
+    nodes = orca.get_table('nodes')
+    nodes = nodes.to_frame().join(nodes2)
+    orca.add_table("nodes", nodes)
+```
 columns added by neighborhood_vars.yaml:
 ```python
 Index([u'sum_residential_units', u'sum_nonresidential_units',
@@ -66,7 +88,7 @@ Index([u'sum_residential_units', u'sum_nonresidential_units',
        u'pct_white', u'pct_black', u'pct_asian', u'pct_two_persons'],
       dtype='object')
 ```
-columns added by prices_vars.yaml:
+* columns added by prices_vars.yaml:
 ```python
 Index([u'residential_price', u'residential_rent', u'retail', u'office',
        u'industrial'],
