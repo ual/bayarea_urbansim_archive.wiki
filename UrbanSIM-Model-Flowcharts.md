@@ -1,8 +1,8 @@
 URBANSIM MODEL FLOWCHARTS(created by Samuel on Aug 3, 2015)
 
-
+# Data Structure
 ## Data
-### from "2015_06_01_bayarea_v3.h5" file
+### [1] from "2015_06_01_bayarea_v3.h5" file
 parcels, buildings,households,jobs,zones
 
 
@@ -16,9 +16,36 @@ store['jobs'] = jobs # http://urbansim.org/Documentation/Parcel/JobsTable
 store['zones'] = zones # http://urbansim.org/Documentation/Parcel/ZonesTable
 store.close()
 ```
+### [2]
+
+### [3]
+
+##Aggregations
+### [1] Definition
+Defined in settings.yaml file in bayarea_urbansim, and is loaded by datasources.py in urbansim_defaults.
+
+```python
+aggregation_tables:
+  - nodes
+  - logsums
 
 
-## Models
+unit_aggregation_tables:
+  - buildings
+  - nodes
+  - logsums
+```
+
+### [2] Usage
+```python
+# creating a residential rental hedonic
+@orca.step('rrh_estimate')
+def rh_cl_estimate(craigslist, aggregations):
+    return utils.hedonic_estimate("rrh.yaml", craigslist, aggregations)
+```
+
+
+# Models
 
 Where do households come from?
 - MTC population synthesizer
