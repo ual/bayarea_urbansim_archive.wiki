@@ -4,7 +4,7 @@ Here's what I've done to set up `bayarea_urbansim` on a new machine.
 * Install the [Anaconda python distribution](https://www.continuum.io/downloads)
 
 * Install [udst/orca](https://github.com/udst/orca/), the orchestration manager for simulations:  
-`conda install --channel jiffyclub orca`
+`pip install orca`
 
 * Install [udst/pandana](https://github.com/udst/pandana) for network aggregation:  
 `conda install --channel synthicity pandana `
