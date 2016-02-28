@@ -71,7 +71,7 @@ def price_vars(net):
     nodes = nodes.to_frame().join(nodes2)
     orca.add_table("nodes", nodes)
 ```
-columns added by neighborhood_vars.yaml:
+* columns added by neighborhood_vars.yaml:
 ```python
 Index([u'sum_residential_units', u'sum_nonresidential_units',
        u'ave_sqft_per_unit', u'ave_lot_size_per_unit', u'population', u'poor',
