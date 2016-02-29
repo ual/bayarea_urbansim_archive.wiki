@@ -10,9 +10,12 @@ When you add a page, please edit this index to include it in the appropriate sec
 * [How to install bayarea_urbansim](https://github.com/ual/bayarea_urbansim/wiki/How-to-install-bayarea_urbansim)
 * [How to get familiar with the code](https://github.com/ual/bayarea_urbansim/wiki/How-to-get-familiar-with-the-code)
 * [Extra notes for going through urbansim code](https://github.com/ual/bayarea_urbansim/wiki/Extra-notes-for-going-through-urbansim-code)
+
+
+#### Spring 2016 Data & Models Reference
 * [UrbanSIM Model Flowcharts](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Model-Flowcharts)
 * [UrbanSIM Data & Settings Walkthrough](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Data-&-Settings-Walkthrough)
-
+* [UrbanSIM Modifying Models](https://github.com/ual/bayarea_urbansim/wiki/Changing-Models)
 #### Spring 2016 notes
 
 * [Spring 2016 Research Plan](https://github.com/ual/bayarea_urbansim/wiki/Spring-2016-Research-Plan)
