@@ -9,7 +9,6 @@ When you add a page, please edit this index to include it in the appropriate sec
 * [Intro to UrbanSim](https://github.com/ual/bayarea_urbansim/blob/arb/arb_notebooks/_urbansim_intro.md)
 * [How to install bayarea_urbansim](https://github.com/ual/bayarea_urbansim/wiki/How-to-install-bayarea_urbansim)
 * [How to get familiar with the code](https://github.com/ual/bayarea_urbansim/wiki/How-to-get-familiar-with-the-code)
-* [Extra notes for going through urbansim code](https://github.com/ual/bayarea_urbansim/wiki/Extra-notes-for-going-through-urbansim-code)
 
 
 #### Spring 2016 Data & Models Reference
