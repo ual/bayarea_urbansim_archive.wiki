@@ -17,7 +17,7 @@ When you add a page, please edit this index to include it in the appropriate sec
 #### UrbanSIM Data & Models Reference
 * [UrbanSIM Model Flowcharts](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Model-Flowcharts)
 * [UrbanSIM Data & Settings Walkthrough](https://github.com/ual/bayarea_urbansim/wiki/UrbanSIM-Data-&-Settings-Walkthrough)
-* [UrbanSIM Modifying Models](https://github.com/ual/bayarea_urbansim/wiki/Changing-Models)
+* [UrbanSIM Modifying Models](https://github.com/ual/bayarea_urbansim/wiki/Modifying-Models)
 
 
 #### Spring 2016 notes
