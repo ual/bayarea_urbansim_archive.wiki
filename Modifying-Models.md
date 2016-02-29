@@ -8,3 +8,5 @@ You'll need to register it in models.py along with creating a new yaml file.
 ### 2.MNL Models
 
 [Reference](https://github.com/ual/bayarea_urbansim/blob/arb/arb_notebooks/HLCM%20estimation.ipynb)
+
+Note: Browse the folder to check out how models changed from hlcm->hlcm_li(separate model for low income households)->hlcm_owner + hlcm_renter(separate households between owner and renter, plus use income_quartile to segment households into 4 groups, and have a separate parameter estimation for each group)
