@@ -98,18 +98,18 @@ git revert <commit_hash>  # where this is the one you want to get rid of
 git reset --soft HEAD
 
 # When you're in conflict resolution state, can check out individual files:
-git checkout --theirs path/of/file  # or --ours
-git add path/of/file
+git checkout --theirs <path/of/file>  # or --ours
+git add <path/of/file>
 git commit -m "Resolves merge conflicts"
 
 # Best way to rename a directory:
-git mv old_name new_name
+git mv <old_name> <new_name>
 git commit -m "Message"
 
 # How to rename a branch:
-git branch -m old_branch new_branch  # rename branch locally
-git push origin :old_branch  # delete the old branch
-git push --set-upstream origin new_branch  # push the new branch, set local branch to track new remote
+git branch -m <old_branch> <new_branch>  # rename branch locally
+git push origin :<old_branch>  # delete the old branch
+git push --set-upstream origin <new_branch>  # push the new branch, set local branch to track new remote
 # other people will have to update their local copies
 
 ```
