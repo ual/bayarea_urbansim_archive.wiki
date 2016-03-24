@@ -101,4 +101,15 @@ git reset --soft HEAD
 git checkout --theirs path/of/file  # or --ours
 git add path/of/file
 git commit -m "Resolves merge conflicts"
+
+# How to properly rename a directory (to ensure keeping version history):
+git mv <old name> <new name>
+git commit -m "Message"
+
+# How to rename a branch:
+git branch -m old_branch new_branch  # rename branch locally
+git push origin :old_branch  # delete the old branch
+git push --set-upstream origin new_branch  # push the new branch, set local branch to track new remote
+# other people will have to update their local copies
+
 ```
