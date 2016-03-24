@@ -55,8 +55,12 @@ git stash pop
 git branch
 git branch -a
 
-# See what's been edited locally since the last time you committed changes:
+# See what's been edited locally since the last time you committed changes
+# (note that this does NOT tell you whether things have changed in the remote repo):
 git status
+
+# Pull changes from the remote repository:
+git pull
 
 # You need to explicitly add new/changed files to the list of what's being tracked
 # before committing them; "git status" gives the commands for that
