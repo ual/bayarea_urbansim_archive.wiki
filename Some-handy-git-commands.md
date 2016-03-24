@@ -102,8 +102,8 @@ git checkout --theirs path/of/file  # or --ours
 git add path/of/file
 git commit -m "Resolves merge conflicts"
 
-# How to properly rename a directory (to ensure keeping version history):
-git mv <old name> <new name>
+# Best way to rename a directory:
+git mv old_name new_name
 git commit -m "Message"
 
 # How to rename a branch:
