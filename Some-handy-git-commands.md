@@ -116,4 +116,7 @@ git push origin :<old_branch>  # delete the old branch
 git push --set-upstream origin <new_branch>  # push the new branch, set local branch to track new remote
 # other people will have to update their local copies
 
+# Clean up local repository after removing branches on Github:
+git remote prune origin
+
 ```
